@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Actualizaciones Sep–Dic · Bellavista Coffee</title>
+<link rel="icon" href="assets/marca/isotipo.svg" type="image/svg+xml">
+<meta name="description" content="Lo que aportan los datos de septiembre a diciembre de 2026: cuándo hubo café húmedo en la marquesina, qué se mantiene y qué se afinó del modelo, y el ciclo diario de humedad.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,600;1,400&family=Inter+Tight:wght@500;600&family=Source+Code+Pro:wght@400;600&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/graficos.js" defer></script>
+<script src="assets/js/graficos-actualizaciones.js" defer></script>
+<script src="assets/js/site.js" defer></script>
+</head>
+<body>
+<header data-site-head></header>
+<main>
+
+  <div class="page-head">
+    <div class="tags"><span class="origen origen--sensores">Sensores</span><span class="origen origen--modelo">Modelo</span></div>
+    <h1>Actualizaciones Sep–Dic</h1>
+    <p class="lede">El estudio original cubrió del 21 de agosto al 12 de septiembre. Los sensores siguieron midiendo hasta el 15 de diciembre de 2026: casi cuatro meses en total. Esta página reúne lo que esos datos nuevos agregan, afinan o dejan abierto. Lo publicado en las demás páginas se deja como está.</p>
+  </div>
+
+  <!-- ============ 1 ============ -->
+  <section id="cafe">
+    <h2>1. Inferencias de café húmedo</h2>
+    <p class="prose">Después del 7 de septiembre no quedó ningún registro de cuándo entró o salió café, ni de cuándo se abrieron puertas y ventanas. Pero el café húmedo deja una huella clara en los sensores: el aire que lo rodea lleva más agua que el resto de la marquesina durante el día (de 8 a 16 h, mientras el calor lo seca), y nada de más en la noche. Buscando esa huella día por día se puede estimar cuándo y dónde hubo café.</p>
+
+    <ul class="claims">
+      <li class="claim">
+        <span class="sello sello--sugestivo">Sugestivo</span>
+        <p class="claim-text">El método encuentra solo, sin que se le digan las fechas, el lote registrado del 25 de agosto al 7 de septiembre.</p>
+        <p class="claim-more">Es una buena señal, aunque no una prueba independiente: la huella se aprendió de ese mismo lote. Como control adicional, se corrió el mismo método con los datos invertidos: produce 2 "episodios" por azar, contra 10 reales.</p>
+      </li>
+    </ul>
+
+    <h3>Cuándo hubo café (estimado)</h3>
+    <div class="tabla-wrap"><table>
+      <thead><tr><th>Desde</th><th>Hasta (dejó de soltar agua)</th><th>Dónde</th><th>Confianza</th></tr></thead>
+      <tbody>
+        <tr><td>25 ago</td><td>7 sep</td><td>Frente, junto a las camas (línea 1)</td><td>Alta · es el lote registrado</td></tr>
+        <tr><td>8 sep</td><td>14 sep</td><td>Frente, junto a las camas</td><td>Alta</td></tr>
+        <tr><td>15 sep</td><td>23 sep</td><td>Frente, junto a las camas</td><td>Alta · la señal más fuerte de un lote</td></tr>
+        <tr><td>24 sep</td><td>26 sep</td><td>Frente, junto a las camas</td><td>Media · corto</td></tr>
+        <tr><td>30 sep</td><td>15 oct</td><td>Medio de la marquesina, lado de las ventanas (sensor 3-3)</td><td>Alta</td></tr>
+        <tr><td>21 oct</td><td>26 oct</td><td>Fondo (sensor 4-2)</td><td>Media · señal débil</td></tr>
+        <tr><td>26 oct</td><td>30 oct</td><td>Medio, lado de las puertas (sensor 3-1)</td><td>Media · señal débil</td></tr>
+        <tr><td>6 nov</td><td>14 nov</td><td>Esquina del fondo, junto a la Puerta N (sensor 5-1)</td><td>Alta</td></tr>
+        <tr><td>15 nov</td><td>15 dic</td><td colspan="2">No se detecta nada (ver la nota sobre diciembre)</td></tr>
+      </tbody>
+    </table></div>
+    <p class="prose"><b>Alta:</b> al menos 5 días, un pico claro, y la humedad extra baja a medida que uno se aleja del punto más húmedo, como hace una fuente real. <b>Media:</b> más corta o más débil; tómela como posible. Dos señales más no pasan la prueba de la distancia y se dejan fuera: el 31 de octubre en la Puerta S (un solo día, justo después de la tormenta del 30: agua que entró, no café) y del 1 al 10 de noviembre en el medio.</p>
+
+    <ul class="claims">
+      <li class="claim">
+        <span class="sello sello--sugestivo">Sugestivo</span>
+        <p class="claim-text">Hubo café casi seguido en el frente de la marquesina del 25 de agosto al 26 de septiembre, en lotes que se renovaron.</p>
+        <p class="claim-more">El lote del 15 de septiembre coincide con las fechas por las que se le preguntó a la finca (15 al 18 de septiembre).</p>
+      </li>
+      <li class="claim">
+        <span class="sello sello--sugestivo">Sugestivo</span>
+        <p class="claim-text">Hubo también aperturas sin registro. Se sabe que existieron, pero no se puede medir su efecto.</p>
+        <p class="claim-more">Una caída brusca del agua adentro mientras afuera no cambia es la huella de aire que se renueva por una puerta o ventana. Esa huella reconoce solos los dos días de prueba de ventiladores. La apertura sin registro más clara es la del 9 de noviembre por la tarde, durante el lote de la esquina del fondo; el 28 de octubre y el 14 de noviembre son dudosos. Las demás caídas bruscas coinciden con aguaceros de la tarde.</p>
+      </li>
+      <li class="claim">
+        <span class="sello sello--confirmar">Por confirmar</span>
+        <p class="claim-text">Lo que el método no puede decir.</p>
+        <p class="claim-more">No distingue café de cualquier otra superficie mojada (lluvia que entra, un piso lavado), ni café que terminó de secarse de café que se retiró. Y necesita días cálidos para ver la huella: los días con señal pasan de 23 de 30 en septiembre a 7 de 30 en noviembre y 0 de 15 en diciembre. Que no aparezca nada después del 15 de noviembre puede significar solo que con días frescos y nublados el método casi no ve.</p>
+      </li>
+    </ul>
+
+    <h3>Lo que cambió en las conclusiones del café</h3>
+    <p class="prose">Con más datos se pudo medir con más detalle. Los dos sensores de control de la línea 5 que habían dejado de reportar a finales de agosto (5-2 y 5-3) se repararon el 23 de octubre, y el análisis se rehízo comparando hora por hora, con los tres sensores de control en los días en que funcionaron juntos (25 al 28 de agosto). El resultado afina las conclusiones de la página <a href="cafe-humedo.html">Café húmedo</a>:</p>
+
+    <ul class="claims">
+      <li class="claim">
+        <span class="sello sello--solido">Sólido</span>
+        <p class="claim-text">La humedad del café se concentra cerca de las camas y baja con la distancia: unos 1,5 puntos de humedad relativa junto al café, menos de 1 a unos 3,5 metros y prácticamente nada a 9 metros.</p>
+        <p class="claim-more">La caída con la distancia se repite con todas las formas de calcularlo. La subida junto al café varía de día en día alrededor de ±0,5 puntos.</p>
+      </li>
+    </ul>
+
+    <div class="chart" data-grafico="act-cafe-distancia"></div>
+
+    <ul class="claims">
+      <li class="claim">
+        <span class="sello sello--solido">Sólido</span>
+        <p class="claim-text">El extremo de la Ventana O es el final de ese gradiente: el punto más lejano del café, donde su efecto ya no se nota.</p>
+        <p class="claim-more">Para mantener seco un lote, alejarlo del café húmedo sí sirve.</p>
+      </li>
+      <li class="claim">
+        <span class="sello sello--sugestivo">Sugestivo</span>
+        <p class="claim-text">Los sensores junto a las camas empezaron a subir hacia las 9 de la mañana del 25 de agosto, unas horas antes de la entrada anotada (5 de la tarde).</p>
+        <p class="claim-more">Puede que el café entrara más temprano o en dos tandas. No cambia los resultados.</p>
+      </li>
+      <li class="claim">
+        <span class="sello sello--confirmar">Por confirmar</span>
+        <p class="claim-text">Qué zonas se secan más rápido.</p>
+        <p class="claim-more">Nunca hubo días sin café nuevo después de un retiro: el siguiente lote entraba a los 1 o 2 días. Los lotes que sí se ven secarse lo hacen a ritmos distintos (los de septiembre bajan a menos de la mitad en una semana; el del medio en octubre, más despacio), pero cada uno estuvo en otro lugar, en otra época y con otro tamaño, así que todavía no se pueden comparar zonas.</p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ============ 2 ============ -->
+  <section id="modelo">
+    <h2>2. Actualizaciones al modelo</h2>
+    <p class="prose">El modelo del aire no se volvió a correr: usa la temperatura de las 11 de la mañana medida por los sensores, y lo que se revisó es si esa temperatura sigue siendo la misma con casi cuatro meses de datos (108 días contra 19).</p>
+
+    <h3>Se mantiene</h3>
+    <ul class="claims">
+      <li class="claim">
+        <span class="sello sello--solido">Sólido</span>
+        <p class="claim-text">La temperatura de las 11:00 que usa el modelo: caliente arriba, fresca abajo.</p>
+        <p class="claim-more">El cuadro de 108 días coincide con el original (correlación 0,92). En el corte del modelo, los sensores altos siguen calientes y los bajos frescos. El modelo y sus conclusiones quedan en pie.</p>
+      </li>
+      <li class="claim">
+        <span class="sello sello--solido">Sólido</span>
+        <p class="claim-text">El lado de las puertas (NE) se calienta primero en la mañana.</p>
+        <p class="claim-more">La hora en que cada sensor empieza a calentarse sigue dependiendo de su posición a lo ancho, no de su altura ni de su posición a lo largo.</p>
+      </li>
+      <li class="claim">
+        <span class="sello sello--solido">Sólido</span>
+        <p class="claim-text">El café húmedo no cambia la forma del cuadro de temperatura de las 11:00.</p>
+        <p class="claim-more">Con y sin café, el orden de sensores calientes y frescos es el mismo (correlación 0,90).</p>
+      </li>
+      <li class="claim">
+        <span class="sello sello--solido">Sólido</span>
+        <p class="claim-text">Las pruebas de ventilador quedan como estaban.</p>
+        <p class="claim-more">No hubo pruebas nuevas, así que no se confirman ni se contradicen.</p>
+      </li>
+    </ul>
+
+    <h3>Lo que cambió</h3>
+    <ul class="claims">
+      <li class="claim">
+        <span class="sello sello--solido">Sólido</span>
+        <p class="claim-text">El orden por altura de las 11:00 viene del sol sobre el techo.</p>
+        <p class="claim-more">Antes era una explicación probable, apoyada en un solo indicador. Con 108 días, es más marcado en los días de más sol según todos los indicadores probados.</p>
+      </li>
+      <li class="claim">
+        <span class="sello sello--solido">Sólido</span>
+        <p class="claim-text">En noviembre y diciembre la diferencia entre arriba y abajo a las 11:00 es mayor.</p>
+        <p class="claim-more">Pasa de unos 1,2 °C en agosto–septiembre a 1,8–2 °C en el corte del modelo. Un escenario de fin de año tendría capas más marcadas.</p>
+      </li>
+      <li class="claim">
+        <span class="sello sello--sugestivo">Sugestivo</span>
+        <p class="claim-text">El lado de las puertas se calienta antes, pero no llega más caliente.</p>
+        <p class="claim-more">Con 19 días parecía que ese lado también alcanzaba un pico mayor; con 108 días esa diferencia desaparece.</p>
+      </li>
+      <li class="claim">
+        <span class="sello sello--sugestivo">Sugestivo</span>
+        <p class="claim-text">El sensor del lado de las ventanas en la línea 5 (5-3) resulta más fresco a las 11:00 de lo que parecía.</p>
+        <p class="claim-more">Su valor anterior salía de muy pocos días. No está en el corte central del modelo, pero sí en el corte del lado de las ventanas.</p>
+      </li>
+    </ul>
+
+    <h3>Sigue abierto</h3>
+    <ul class="claims">
+      <li class="claim">
+        <span class="sello sello--confirmar">Por confirmar</span>
+        <p class="claim-text">Si el café calienta el extremo noroeste.</p>
+        <p class="claim-more">El sensor 5-3 marca unos 0,4 °C más en los días con café estimado, pero esos días son sobre todo de noviembre, así que no se puede separar el efecto del café del de la época.</p>
+      </li>
+      <li class="claim">
+        <span class="sello sello--confirmar">Por confirmar</span>
+        <p class="claim-text">Qué tan intenso es el orden por altura con café.</p>
+        <p class="claim-more">La forma no cambia, pero en los días del lote registrado la diferencia entre arriba y abajo fue 25 a 45 % menor. Como esos días son de agosto y los de comparación son sobre todo de noviembre y diciembre, todavía no se puede atribuir al café.</p>
+      </li>
+      <li class="claim">
+        <span class="sello sello--confirmar">Por confirmar</span>
+        <p class="claim-text">Qué recoge el agua que la marquesina pierde de noche (ver la sección 3).</p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ============ 3 ============ -->
+  <section id="ciclo">
+    <h2>3. La marquesina gana más agua que afuera en la mañana, y menos en la noche</h2>
+    <p class="prose">Este era el patrón más interesante del estudio original, y con cuatro meses de datos se sostiene: <b>en todos los meses, de agosto a diciembre, con café y sin café, el aire de adentro gana más agua que el de afuera entre las 6 y las 9 de la mañana, y gana menos (o pierde) de noche.</b> No es un rasgo del café ni de unas pocas semanas: es propio de la marquesina. En diciembre se cumplió en las 15 mañanas medidas; en noviembre, en las 21 noches.</p>
+
+    <div class="chart" data-grafico="act-manana-noche"></div>
+
+    <p class="prose">Mirando cuánta agua tiene el aire, y no solo cuánta gana, el cuadro se completa: <b>de noche, el aire de adentro siempre tiene menos agua que el de afuera</b>. Entre la medianoche y las 6 no hubo un solo día, en ningún mes, en que adentro estuviera más húmedo. Con la marquesina cerrada, el aire de adentro pierde agua mientras el de afuera se humedece. En la mañana, al abrir, entra ese aire más húmedo y la marquesina recupera en promedio un 60 % de la diferencia antes de las 10. Al mediodía la situación se invierte: entre las 12 y las 14, adentro está más húmedo que afuera en 7 u 8 de cada 10 días de agosto a noviembre (en diciembre, menos).</p>
+
+    <ul class="claims">
+      <li class="claim">
+        <span class="sello sello--solido">Sólido</span>
+        <p class="claim-text">El ciclo se repite en todos los meses, con y sin café.</p>
+        <p class="claim-more">Con todos los días, los intervalos de confianza de la mañana y de la noche quedan, mes a mes, del mismo lado del cero. Contando solo los días sin café estimado, la dirección es la misma (con intervalos más anchos donde hay pocos días).</p>
+      </li>
+      <li class="claim">
+        <span class="sello sello--solido">Sólido</span>
+        <p class="claim-text">Todas las noches, el aire de adentro tiene menos agua que el de afuera.</p>
+      </li>
+      <li class="claim">
+        <span class="sello sello--sugestivo">Sugestivo</span>
+        <p class="claim-text">Lo que se gana en la mañana es sobre todo aire de afuera que entra al abrir, no el agua de la noche que vuelve.</p>
+        <p class="claim-more">Día a día, lo que la marquesina gana en la mañana no depende de lo que perdió la noche anterior. Lo que sí lo acompaña es cuánto más seca que afuera amanece. No se descarta que una parte del agua de la noche vuelva.</p>
+      </li>
+      <li class="claim">
+        <span class="sello sello--hipotesis">Hipótesis</span>
+        <p class="claim-text">El agua de la noche la recoge algo dentro de la marquesina: la madera, la malla, el piso, o rocío en el techo.</p>
+        <p class="claim-more">El rocío en el techo sigue siendo posible, pero no se puede ver con estos sensores: el aire cerca del techo queda 2 a 4,6 °C por encima de su punto de rocío, y un techo enfriado por el cielo nocturno puede estar así de frío sin que el aire lo muestre. Un sensor de temperatura en el techo lo resolvería.</p>
+      </li>
+    </ul>
+
+    <p class="prose">En la práctica: mantener la marquesina cerrada de noche ayuda, porque afuera el aire está más húmedo; abrir muy temprano (6–7 h) mete agua; y es hacia el mediodía cuando renovar el aire saca agua de la marquesina. Es una lectura de los datos, no una regla probada: la hora real de apertura no quedó registrada.</p>
+  </section>
+
+  <details class="tecnico">
+    <summary>Detalle técnico <span class="sub">sensores, método, números</span></summary>
+    <div class="body">
+      <p><b>Datos.</b> 21 de agosto al 15 de diciembre de 2026. Del 21 de agosto al 12 de septiembre los datos son idénticos, fila por fila, a los del estudio original.</p>
+      <p><b>Sensores.</b> 5-2 y 5-3 (humedad y temperatura) funcionaron hasta el 28 de agosto hacia las 9 h y volvieron el 23 de octubre a las 13:23, tras la reparación; desde entonces siguen al sensor 5-1 con ±0,3 puntos. En esa misma visita se perdió el sensor externo 6-3, que no volvió. Un evento afuera hacia el 30 de octubre a las 18 h dejó fuera al externo 6-2 hasta el 5 de noviembre y al 6-1 hasta la mañana siguiente; desde entonces el 6-1 falla en algunas noches saturadas (marca 100 % y luego 0), y esas horas se completan con 100 %. La referencia de afuera se calibra con los tres externos mientras funcionaron juntos (concuerdan dentro de 0,1–0,3 g/m³). Los sensores de adentro derivan entre sí 1 a 1,5 puntos de humedad relativa de agosto a diciembre.</p>
+      <p><b>Café, subida por distancia.</b> Control = promedio de 5-1, 5-2 y 5-3 en cada intervalo de 5 minutos, solo cuando los tres reportan; referencia del 22 al 25 de agosto (17 h), subida del 25 de agosto (17 h) al 28 de agosto (9 h), comparando cada hora del día con la misma hora de la referencia. Correlación de rangos entre subida y distancia: −0,95 (11 sensores; con variantes del cálculo, −0,87 a −0,95). Junto al café, las variantes dan +0,8 a +2,0 puntos.</p>
+      <p><b>Café, episodios.</b> Para cada lugar, el agua de más sobre el promedio de adentro entre las 9 y las 15 h, comparada con los días sin señal. Un día cuenta si supera 3 desviaciones y 0,15 g/m³; un episodio, si dura 3 días o más. Los episodios de confianza alta aparecen en 21 a 27 de 27 combinaciones de umbrales probadas, y su señal baja con la distancia (correlación −0,64 a −0,97).</p>
+      <p><b>Ciclo diario.</b> Agua ganada por hora (g/m³) en horas completas, promedio de los 13 lugares de adentro contra el promedio de los externos disponibles; intervalos de confianza por remuestreo de días. Mañana = suma de las horas que empiezan a las 6, 7 y 8; noche = de las 18 a las 5. Prueba de "la misma agua", con 44 días sin café estimado: la diferencia adentro–afuera a las 10 h no sigue a la de las 18 h del día anterior (r = +0,09); la ganancia de la mañana no sigue a la pérdida de la noche (ρ = −0,05); sí sigue a la diferencia a las 6 h (pendiente −0,60, R² = 0,25).</p>
+      <p><b>Revisión.</b> Los números y argumentos de esta página fueron revisados por un segundo análisis independiente, que verificó cada cifra contra los resultados y discutió las conclusiones débiles; sus observaciones ya están incorporadas.</p>
+    </div>
+  </details>
+
+  <nav data-pager></nav>
+</main>
+<footer class="site-foot">
+  <p>Estudio del área de secado de Bellavista Coffee · datos del 21 de agosto al 15 de diciembre de 2026.</p>
+  <p class="credito"><img src="assets/marca/isotipo.svg" alt="" width="18" height="21"> © 2026 Tunjo Smart Solutions · <a href="mailto:jchacon@tunjosolutions.co">jchacon@tunjosolutions.co</a> · <a href="https://co.linkedin.com/company/tunjosolutions" rel="noopener">LinkedIn</a></p>
+</footer>
+</body>
+</html>
