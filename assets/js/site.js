@@ -15,6 +15,7 @@
     { href: "modelo.html", titulo: "El modelo" },
     { href: "finca.html", titulo: "Para la finca" },
     { href: "proximos-pasos.html", titulo: "Próximos pasos" },
+    { href: "actualizaciones.html", titulo: "Actualizaciones Sep–Dic" },
   ];
 
   const actual = (location.pathname.split("/").pop() || "index.html");
